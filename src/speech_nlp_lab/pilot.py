@@ -89,13 +89,25 @@ def run_pilot(config: PilotConfig) -> tuple[pd.DataFrame, pd.DataFrame]:
 
         result = model.transcribe(str(audio_path), word_timestamps = True)
         words: list[dict] = []
-        for seg in result.get("segments", []):
-            for word in seg.get("words", []) or []:
+        for seg in result.get("segments", []) or []:
+            raw_words = seg.get("words") if isinstance(seg, dict) else getattr(seg, "words", None)
+            for w in raw_words or []:
+                if w is None:
+                    continue
+                if isinstance(w, dict):
+                    word_text = w.get("word", "")
+                    start_sec = w.get("start", 0.0)
+                    end_sec = w.get("end", 0.0)
+                else:
+                    word_text = getattr(w, "word", "")
+                    start_sec = getattr(w, "start", 0.0)
+                    end_sec = getattr(w, "end", 0.0)
+
                 words.append(
                     {
-                        "word": str(w.get("word","")).strip(),
-                        "start": float(w.get("start", 0.0)),
-                        "end": float(w.get("end", 0.0))
+                        "word": str(word_text or "").strip(),
+                        "start": float(start_sec if start_sec is not None else 0.0),
+                        "end": float(end_sec if end_sec is not None else 0.0),
                     }
                 )
 
@@ -161,3 +173,6 @@ def run_pilot(config: PilotConfig) -> tuple[pd.DataFrame, pd.DataFrame]:
     clip_df.to_csv(config.output_dir / "pilot_clip_summary.csv", index=False)
     word_df.to_csv(config.output_dir / "pilot_word_details.csv", index=False)
     return clip_df, word_df
+
+def main(config_path: Path) -> None:
+    run_pilot(config_path)
