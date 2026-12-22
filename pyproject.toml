@@ -10,6 +10,7 @@ requires-python = ">=3.12"
 dependencies = [
     "accelerate>=1.16.0",
     "datasets>=5.2.0",
+    "faster-whisper>=1.2.1",
     "jupyterlab>=4.7.0",
     "librosa>=1.0.1",
     "openai-whisper>=20250625",
