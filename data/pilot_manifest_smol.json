@@ -3,72 +3,72 @@
     "clip_id": "AH_pilot_visit_1_1",
     "speaker_id": "AH_pilot",
     "condition": "passageWarmUp",
-    "audio_path": "C:/Users/anarc/speech-nlp-lab/data/AH_pilot/visit_1/1.wav"
+    "audio_path": "./data/AH_pilot/visit_1/1.wav"
   },
   {
     "clip_id": "AH_pilot_visit_1_2",
     "speaker_id": "AH_pilot",
     "condition": "passageWarmUp",
-    "audio_path": "C:/Users/anarc/speech-nlp-lab/data/AH_pilot/visit_1/2.wav"
+    "audio_path": "./data/AH_pilot/visit_1/2.wav"
   },
   {
     "clip_id": "AH_pilot_visit_1_3",
     "speaker_id": "AH_pilot",
     "condition": "passageWarmUp",
-    "audio_path": "C:/Users/anarc/speech-nlp-lab/data/AH_pilot/visit_1/3.wav"
+    "audio_path": "./data/AH_pilot/visit_1/3.wav"
   },
   {
     "clip_id": "AH_pilot_visit_1_4",
     "speaker_id": "AH_pilot",
     "condition": "passageWarmUp",
-    "audio_path": "C:/Users/anarc/speech-nlp-lab/data/AH_pilot/visit_1/4.wav"
+    "audio_path": "./data/AH_pilot/visit_1/4.wav"
   },
   {
     "clip_id": "AH_pilot_visit_1_5",
     "speaker_id": "AH_pilot",
     "condition": "passageWarmUp",
-    "audio_path": "C:/Users/anarc/speech-nlp-lab/data/AH_pilot/visit_1/5.wav"
+    "audio_path": "./data/AH_pilot/visit_1/5.wav"
   },
   {
     "clip_id": "AH_pilot_visit_1_6",
     "speaker_id": "AH_pilot",
     "condition": "passageWarmUp",
-    "audio_path": "C:/Users/anarc/speech-nlp-lab/data/AH_pilot/visit_1/6.wav"
+    "audio_path": "./data/AH_pilot/visit_1/6.wav"
   },
   {
     "clip_id": "AH_pilot_visit_1_7",
     "speaker_id": "AH_pilot",
     "condition": "passageWarmUp",
-    "audio_path": "C:/Users/anarc/speech-nlp-lab/data/AH_pilot/visit_1/7.wav"
+    "audio_path": "./data/AH_pilot/visit_1/7.wav"
   },
   {
     "clip_id": "AH_pilot_visit_1_8",
     "speaker_id": "AH_pilot",
     "condition": "passageWarmUp",
-    "audio_path": "C:/Users/anarc/speech-nlp-lab/data/AH_pilot/visit_1/8.wav"
+    "audio_path": "./data/AH_pilot/visit_1/8.wav"
   },
   {
     "clip_id": "AH_pilot_visit_1_9",
     "speaker_id": "AH_pilot",
     "condition": "passageWarmUp",
-    "audio_path": "C:/Users/anarc/speech-nlp-lab/data/AH_pilot/visit_1/9.wav"
+    "audio_path": "./data/AH_pilot/visit_1/9.wav"
   },
   {
     "clip_id": "AH_pilot_visit_1_10",
     "speaker_id": "AH_pilot",
     "condition": "passageWarmUp",
-    "audio_path": "C:/Users/anarc/speech-nlp-lab/data/AH_pilot/visit_1/10.wav"
+    "audio_path": "./data/AH_pilot/visit_1/10.wav"
   },
   {
     "clip_id": "AH_pilot_visit_1_11",
     "speaker_id": "AH_pilot",
     "condition": "passageWarmUp",
-    "audio_path": "C:/Users/anarc/speech-nlp-lab/data/AH_pilot/visit_1/11.wav"
+    "audio_path": "./data/AH_pilot/visit_1/11.wav"
   },
   {
     "clip_id": "AH_pilot_visit_1_12",
     "speaker_id": "AH_pilot",
     "condition": "passageWarmUp",
-    "audio_path": "C:/Users/anarc/speech-nlp-lab/data/AH_pilot/visit_1/12.wav"
+    "audio_path": "./data/AH_pilot/visit_1/12.wav"
   }
 ]
